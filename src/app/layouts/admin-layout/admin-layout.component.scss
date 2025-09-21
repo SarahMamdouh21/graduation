@@ -1,0 +1,29 @@
+// Variables
+$nav-width: 260px;
+$transition-speed: 0.3s;
+
+// Admin Layout
+.admin-layout {
+  min-height: 100vh;
+  display: flex;
+  
+  // Main Content
+  .main-content {
+    flex: 1;
+    margin-left: $nav-width;
+    padding: 2rem;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    transition: margin-left $transition-speed ease;
+  }
+}
+
+// Responsive Styles
+@media (max-width: 768px) {
+  .admin-layout {
+    .main-content {
+      margin-left: 0;
+      padding: 1rem;
+    }
+  }
+}
